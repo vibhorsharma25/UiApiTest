@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TestShard5" parallel="methods" thread-count="3">
+    
+    <listeners>
+        <listener class-name="com.company.framework.listeners.TestListener"/>
+        <listener class-name="com.company.framework.listeners.AllureTestListener"/>
+    </listeners>
+    
+    <test name="Database Tests">
+        <classes>
+            <class name="com.company.tests.database.UserDatabaseTest"/>
+        </classes>
+    </test>
+    
+</suite>

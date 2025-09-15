@@ -1,0 +1,32 @@
+[
+    {
+        "name": "John Smith",
+        "email": "john.smith@example.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "name": "Jane Doe",
+        "email": "jane.doe@example.com",
+        "gender": "female", 
+        "status": "active"
+    },
+    {
+        "name": "Bob Johnson",
+        "email": "bob.johnson@example.com",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "name": "Alice Williams",
+        "email": "alice.williams@example.com",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "name": "Mike Davis",
+        "email": "mike.davis@example.com",
+        "gender": "male",
+        "status": "active"
+    }
+]

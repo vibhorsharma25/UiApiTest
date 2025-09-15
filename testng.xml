@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationTestSuite" parallel="methods" thread-count="5">
+    
+    <listeners>
+        <listener class-name="com.company.framework.listeners.TestListener"/>
+        <listener class-name="com.company.framework.listeners.AllureTestListener"/>
+    </listeners>
+    
+    <test name="UI Tests" preserve-order="true">
+        <classes>
+            <class name="com.company.tests.ui.LoginTest"/>
+            <class name="com.company.tests.ui.ProductTest"/>
+        </classes>
+    </test>
+    
+    <test name="API Tests" preserve-order="true">
+        <classes>
+            <class name="com.company.tests.api.UserApiTest"/>
+            <class name="com.company.tests.api.ProductApiTest"/>
+        </classes>
+    </test>
+    
+    <test name="Database Tests" preserve-order="true">
+        <classes>
+            <class name="com.company.tests.database.UserDatabaseTest"/>
+        </classes>
+    </test>
+    
+</suite>

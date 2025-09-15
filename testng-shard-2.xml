@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TestShard2" parallel="methods" thread-count="3">
+    
+    <listeners>
+        <listener class-name="com.company.framework.listeners.TestListener"/>
+        <listener class-name="com.company.framework.listeners.AllureTestListener"/>
+    </listeners>
+    
+    <test name="UI Tests Shard 2">
+        <classes>
+            <class name="com.company.tests.ui.LoginTest">
+                <methods>
+                    <include name="testEmptyCredentialsLogin"/>
+                    <include name="testLockedUserLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+</suite>

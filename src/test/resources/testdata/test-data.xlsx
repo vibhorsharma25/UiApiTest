@@ -1,0 +1,13 @@
+# This would be an Excel file with test data
+# For demonstration, I'm creating a note about the Excel file structure:
+# 
+# Sheet: LoginData
+# Columns: username | password | expected_result
+# Data rows would contain the same data as login-data.csv
+#
+# Sheet: UserData  
+# Columns: name | email | gender | status
+# Data rows would contain user test data
+#
+# Note: In a real implementation, you would create actual Excel files
+# using tools like Apache POI or by manually creating them
